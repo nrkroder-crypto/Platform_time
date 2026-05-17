@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0414\u0438\u043C\u0430\u0436\\Desktop\\\u0401\u041D\u0418\u041A\u0421\\2DPlatformer-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1542CB3-1356-D386-29DD-9FB767AE490D}|Assembly-CSharp.csproj|c:\\users\\\u0434\u0438\u043C\u0430\u0436\\desktop\\\u0451\u043D\u0438\u043A\u0441\\2dplatformer-master\\assets\\autoinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1542CB3-1356-D386-29DD-9FB767AE490D}|Assembly-CSharp.csproj|solutionrelative:assets\\autoinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoInventory.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043C\u0430\u0436\\Desktop\\\u0401\u041D\u0418\u041A\u0421\\2DPlatformer-master\\Assets\\AutoInventory.cs",
+              "RelativeDocumentMoniker": "Assets\\AutoInventory.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043C\u0430\u0436\\Desktop\\\u0401\u041D\u0418\u041A\u0421\\2DPlatformer-master\\Assets\\AutoInventory.cs",
+              "RelativeToolTip": "Assets\\AutoInventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T17:22:39.062Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
